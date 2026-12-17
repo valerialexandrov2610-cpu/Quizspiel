@@ -51,7 +51,7 @@ Das Programm besteht aus 5 Klassen in der Datei `Quiz.java`:
 Verwendete Konzepte: Variablen, `if`/`else`, `for`- und `do-while`-Schleifen, Arrays, Klassen und Objekte, Vererbung (`extends`, `super`), Polymorphismus (Überschreiben von Methoden) und Ausnahmebehandlung (`try`/`catch`).
 
 ## Planungsdokumente
-* Die Flussdiagramme befinden sich im Ordner `/docs/flussdiagramme`:
+* Die Flussdiagramme befinden sich im Ordner `docs `:
   * `01_hauptablauf.png` – Ablauf des ganzen Quiz (Methode `main`)
   * `02_antwort_pruefen_zahl.png` – Antwort prüfen bei Auswahl- und Zahlen-Fragen
   * `03_antwort_pruefen_janein.png` – Antwort prüfen bei Ja/Nein-Fragen
@@ -59,7 +59,7 @@ Verwendete Konzepte: Variablen, `if`/`else`, `for`- und `do-while`-Schleifen, Ar
 * Die Vor- und Nachbedingungen für die Kernmethoden sind in der Datei `/docs/bedingungen.md` und zusätzlich als Kommentare direkt im Code dokumentiert.
 
 ### Flussdiagramm: Hauptablauf
-![Flussdiagramm Hauptablauf](docs/flussdiagramme/01_hauptablauf.png)
+![Flussdiagramm Hauptablauf](docs/01_hauptablauf.png)
 
 ## Autor
-* **Valeri Alexandrov** - Fakultetsnummer: 271226003
+* **Valeri Alexandrov** - Fakultätsnummer: 271226003
