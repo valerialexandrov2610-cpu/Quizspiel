@@ -62,4 +62,4 @@ Verwendete Konzepte: Variablen, `if`/`else`, `for`- und `do-while`-Schleifen, Ar
 ![Flussdiagramm Hauptablauf](docs/flussdiagramme/01_hauptablauf.png)
 
 ## Autor
-* **Valeri Alexandrov** - Matrikelnummer: 271226003
+* **Valeri Alexandrov** - Fakultetsnummer: 271226003
